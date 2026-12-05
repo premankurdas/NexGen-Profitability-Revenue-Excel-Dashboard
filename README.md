@@ -2,7 +2,7 @@
 
 An interactive **Microsoft Excel** dashboard that shows revenue, gross profit and margin by month, country, region and sales channel.
 
-[Dashboard](images/dashboard.png)
+<img width="1602" height="892" alt="dashboard" src="https://github.com/user-attachments/assets/ffed52a1-6abb-470a-a280-055012ff902c" />
 
 **Tools:** Excel · PivotTables · PivotCharts · Slicers · Map Chart  
 **Author:** Premankur Das
@@ -66,7 +66,7 @@ Based on the full-year view with no slicers applied. Chart values are rounded to
 | **Pivot Tables** | The PivotTables behind each KPI and chart |
 | **Data** | 2,707 order records, one row per order ID |
 
-![Pivot tables](images/pivot-tables.png)
+<img width="1907" height="987" alt="pivot-tables" src="https://github.com/user-attachments/assets/cc7b486a-0c0d-4641-a9ea-329e475dff91" />
 
 ## Dataset
 
@@ -84,7 +84,7 @@ Source: [add the dataset source here, and say if it is a practice or simulated d
 | `Unit Price`, `Discount %`, `Unit Cost` | Price before discount, discount applied, and cost per unit |
 | `Revenue`, `COGS`, `Gross Profit`, `Gross Margin %` | Calculated measures |
 
-![Data preview](images/data-preview.png)
+<img width="1668" height="653" alt="data-preview" src="https://github.com/user-attachments/assets/8a29700f-9118-42a6-8537-7907b3927ca2" />
 
 ### How the measures are calculated
 
