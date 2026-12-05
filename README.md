@@ -2,7 +2,7 @@
 
 An interactive **Microsoft Excel** dashboard that shows revenue, gross profit and margin by month, country, region and sales channel.
 
-![Dashboard](images/dashboard.png)
+[Dashboard](images/dashboard.png)
 
 **Tools:** Excel · PivotTables · PivotCharts · Slicers · Map Chart  
 **Author:** Premankur Das
